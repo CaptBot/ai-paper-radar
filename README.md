@@ -3,6 +3,10 @@
 根据每位订阅用户的**研究领域、当前研究问题、关注方法**，每周自动检索最近 7 天的顶会顶刊论文，
 经 LLM 筛选、中文总结后，生成个性化 HTML 论文周报并定时发送到指定邮箱。
 
+## English summary
+
+AI Paper Radar is a personalized weekly paper digest: it retrieves recent papers from OpenAlex and arXiv, filters and summarizes them with an LLM, and delivers a curated HTML digest by email. Built with FastAPI, React and Docker Compose.
+
 ## 功能一览
 
 | 模块 | 说明 |
@@ -27,7 +31,7 @@
 ## 快速部署
 
 ```bash
-git clone <你的仓库地址>
+git clone https://github.com/CaptBot/ai-paper-radar.git
 cd ai-paper-radar
 
 cp .env.example .env
